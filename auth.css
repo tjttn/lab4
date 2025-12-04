@@ -1,0 +1,118 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background: #fafafa;
+  color: #333;
+}
+
+/* шапка */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: white;
+  padding: 15px 30px;
+  box-shadow: 0 1px 5px rgba(0,0,0,0.1);
+}
+
+.logo {
+  font-weight: bold;
+  font-size: 18px;
+}
+
+.profile-icon {
+  font-size: 22px;
+  cursor: pointer;
+}
+
+/* контейнер */
+.auth-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 60px 20px;
+}
+
+/* блок формы */
+.auth-box {
+  background: white;
+  width: 360px;
+  padding: 30px;
+  border-radius: 16px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.08);
+  border: 1px solid #eee;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.auth-box h2 {
+  text-align: center;
+  margin-bottom: 10px;
+}
+
+/* поля */
+.auth-box input {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  font-size: 14px;
+}
+
+/* кнопка */
+.auth-btn {
+  padding: 10px;
+  background: #fff;
+  border: 1px solid #333;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.auth-btn:hover {
+  background: #f7f7f7;
+}
+
+/* переключатель */
+.auth-switch {
+  text-align: center;
+  font-size: 13px;
+  color: #666;
+}
+
+.auth-switch a {
+  color: #2a5ecf;
+  text-decoration: none;
+}
+
+footer {
+  text-align: left;
+  font-size: 12px;
+  color: #888;
+  margin-top: 50px;
+  padding: 20px;
+  border-top: 1px solid #ddd;
+  background: #fff;
+}
+
+.header-right {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.home-icon {
+  font-size: 22px;
+  cursor: pointer;
+  text-decoration: none;
+  color: #333;
+}
+
+.home-icon:hover {
+  opacity: 0.7;
+}
+
+.profile-icon {
+  font-size: 22px;
+  cursor: pointer;
+}
